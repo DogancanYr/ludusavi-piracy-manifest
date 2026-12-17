@@ -5,10 +5,46 @@ Goldberg Fork (Emulator):
         - save
       when:
         - os: windows
+    "<xdgData>/GSE Saves":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<home>/.local/share/GSE Saves":
+      tags:
+        - save
+      when:
+        - os: linux
 
 Goldberg (Emulator):
   files:
     "<winAppData>/Goldberg SteamEmu Saves":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<xdgData>/Goldberg SteamEmu Saves":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<home>/.local/share/Goldberg SteamEmu Saves":
+      tags:
+        - save
+      when:
+        - os: linux
+
+Goldberg UplayEmu (Emulator):
+  files:
+    "<winAppData>/Goldberg UplayEmu Saves":
+      tags:
+        - save
+      when:
+        - os: windows
+
+R1 UplayEmu (Emulator):
+  files:
+    "<winAppData>/R1 UplayEmu Saves":
       tags:
         - save
       when:
@@ -34,10 +70,15 @@ EMPRESS (Emulator):
         - save
       when:
         - os: windows
+    "<winPublic>/Documents/EMPRESS":
+      tags:
+        - save
+      when:
+        - os: windows
 
 Rune (Emulator):
   files:
-    "<winPublic>/Documents/Steam/Rune":
+    "<winPublic>/Documents/Steam/RUNE":
       tags:
         - save
       when:
@@ -45,7 +86,7 @@ Rune (Emulator):
 
 Codex (Emulator):
   files:
-    "<winPublic>/Documents/Steam/Codex":
+    "<winPublic>/Documents/Steam/CODEX":
       tags:
         - save
       when:
@@ -63,7 +104,7 @@ SkidRow (Emulator):
         - save
       when:
         - os: windows
-    "<winLocalAppData>/skidrow":
+    "<winLocalAppData>/SKIDROW":
       tags:
         - save
       when:
@@ -72,6 +113,22 @@ SkidRow (Emulator):
 SmartSteamEmu (Emulator):
   files:
     "<winAppData>/SmartSteamEmu":
+      tags:
+        - save
+      when:
+        - os: windows
+
+Nemirtingas Epic Emu (Emulator):
+  files:
+    "<winAppData>/NemirtingasEpicEmu":
+      tags:
+        - save
+      when:
+        - os: windows
+
+anadius LSX (Emulator):
+  files:
+    "<winLocalAppData>/anadius/LSX emu":
       tags:
         - save
       when:
@@ -113,14 +170,6 @@ UniverseLAN (Emulator):
       when:
         - os: windows
     "<winLocalAppData>/UniverseLAN":
-      tags:
-        - save
-      when:
-        - os: windows
-
-Razor1911 (Emulator):
-  files:
-    "<winAppData>/.1911":
       tags:
         - save
       when:
