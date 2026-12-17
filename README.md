@@ -16,7 +16,9 @@ A **manifest** that provides **emulator related paths** for **Ludusavi**, includ
 ✅ If done correctly, you should see timestamps for `Checked:` and `Updated:`
 <img width="1882" height="240" alt="Ekran görüntüsü 2025-11-21 224131" src="https://github.com/user-attachments/assets/a3af76b7-523c-43ea-b659-144ab30ecdf1" />
 
-## 💾 File Paths
+&nbsp;
+
+<h1 align="center">💾 File Paths</h1>
 
 ## 🪟 Windows
 
@@ -49,7 +51,7 @@ A **manifest** that provides **emulator related paths** for **Ludusavi**, includ
 |---|---|
 | Nemirtingas Epic Emulator | `%APPDATA%\NemirtingasEpicEmu` |
 
-### 🏆 EA (Origin / EA App) Emulators
+### 🏆 EA App (Origin) Emulators
 
 | Emulator | File Paths |
 |---|---|
